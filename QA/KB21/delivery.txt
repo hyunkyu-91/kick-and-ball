@@ -1,0 +1,46 @@
+PASS KB21.2
+PC 0.21.2 executable and game assembly match the tested files
+PC 43 unique test cases, no failed assertions
+Exclusive handles, denied writes, exact confirmation, stale writer, one generation advance
+Resume04 11 checks with identical assembly
+Sibling04 13 checks with identical assembly
+Recovered the interrupted QA meeting with preserved identity, test results and contract
+KB21 LEGACY PASS games=4096 turns=368099 walkoffs=107 roles=4 seats=9
+Lens04 video hash and full decode
+Scene05 video hash and full decode
+Arm02 video hash and full decode
+Live local playback, paired comparison and chapter menu
+
+Selected lines from the isolated runtime logs
+debutStore21 KB21 REGISTER_LOCK retry=3 heldRefused=True afterMove=1 confirmRead=1 wrongDenied=True permissionDenied=True
+debutStore21 KB21 REGISTER retries=2 page=Locker seq=22
+debutStore21 KB21 REGISTRATION refusedAttempts=4 transient=2 prev=21 next=22 stale=True fullPayload=True
+debutStore21 KB18 FINISH signature=30 club=5 role=0 slot=4 games=1 paid=480
+cross KB21 DEAD four-ball forced=1 hold-third=2 third-strike=1 replay=ok
+cross KB21 LINEUP games=512 turns=44107 replay=14712 skipped=176 walkOff=22 playerRuns=130
+cross KB21 SCORE calls=96 first/slide/ground/fly masks=8 offense+defense foul=24 HR=8 orders=9
+call21 KB21 RESUME Double arm=False tape=4 top=True runs=2 score=2-0 bags=6 phase=Auto
+callOut21 KB21 RESUME GroundOut arm=False tape=4 top=False runs=0 score=0-0 bags=0 phase=Auto
+callArm21 KB21 RESUME Double arm=True tape=4 top=True runs=2 score=2-0 bags=6 phase=Ready
+callHomer21 KB21 RESUME HomeRun arm=False tape=4 top=True runs=4 score=4-0 bags=0 phase=Auto
+callArmHR21 KB21 RESUME HomeRun arm=True tape=4 top=True runs=4 score=4-0 bags=0 phase=Ready
+skipKick21 KB21 CROSS arm=False early=True steps=1 next=Auto score=4-0 tape=4 saves=1
+skipArm21 KB21 CROSS arm=True early=True steps=1 next=Ready score=0-4 tape=4 saves=1
+crossKick21 KB21 CROSS arm=False early=False steps=5 next=Auto score=4-0 tape=4 saves=1
+crossArm21 KB21 CROSS arm=True early=False steps=5 next=Ready score=0-4 tape=4 saves=1
+callArmOut21 KB21 RESUME GroundOut arm=True tape=4 top=False runs=0 score=0-0 bags=0 phase=Auto
+callArmFly21 KB21 RESUME FlyOut arm=True tape=4 top=False runs=0 score=0-0 bags=0 phase=Auto
+callFly21 KB21 RESUME FlyOut arm=False tape=4 top=False runs=0 score=0-0 bags=0 phase=Auto
+callThrough21 KB21 RESUME Single arm=False tape=4 top=True runs=1 score=1-0 bags=7 phase=Auto
+beforeKick21 KB21 BEFORE arm=False tape=3 outs=0 bases=7 phase=Ready
+beforeArm21 KB21 BEFORE arm=True tape=3 outs=0 bases=7 phase=Ready
+pauseKick21 KB21 RESUME HomeRun arm=False tape=4 top=True runs=4 score=4-0 bags=0 phase=Auto
+pauseArm21 KB21 RESUME HomeRun arm=True tape=4 top=True runs=4 score=4-0 bags=0 phase=Ready
+board KB03 BOARD games=480 completed=38758 thirdOut=8511 change=8050 teammateScoresHodu=644 walkoff=19
+debut KB18 FINISH signature=30 club=5 role=0 slot=4 games=1 paid=480
+debutArm KB18 FINISH signature=30 club=6 role=1 slot=4 games=1 paid=0
+debutSettle KB18 FINISH signature=30 club=5 role=0 slot=4 games=4 paid=480
+debutMid KB18 FINISH signature=30 club=6 role=2 slot=4 games=4 paid=500
+debutClose KB18 FINISH signature=30 club=6 role=3 slot=4 games=4 paid=250
+debutLow KB18 FINISH signature=30 club=5 role=0 slot=4 games=1 paid=480
+debutPitch3 KB18 FINISH signature=30 club=6 role=1 slot=4 games=4 paid=500

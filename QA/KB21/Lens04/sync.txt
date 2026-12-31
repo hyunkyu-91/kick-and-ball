@@ -1,0 +1,1 @@
+30 fps, 976 frames, 32.533 s, 22 game cues, peak 0.5340

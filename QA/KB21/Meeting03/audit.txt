@@ -1,0 +1,8 @@
+same contract, test results, name, appearance and seed = True
+KB18 RESUME page=Meeting tests=5 club=5 pin=2 signed=True settled=False games=0 resume=False
+KB18 COMMIT page=Locker seq=22 count=5 arm=False club=5 duty=0 slot=4 signed=True settled=False
+KB 44.03 Final 9 5-4 5PA Double
+KB 45.23 Final 9 5-4 5PA Double
+KB18 FINISH signature=30 club=5 role=0 slot=4 games=1 paid=480
+KB03 PASS debutResume clock=47.23296 frames=1417
+E8FD605483A4D36C23DD8868EDDCF7F6AB728EE947A4AB5A3433D906C0397D58

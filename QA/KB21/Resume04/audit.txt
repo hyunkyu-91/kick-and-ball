@@ -1,0 +1,11 @@
+third ok=True exit=0 KB18 RESUME page=Test tests=3 club=-1 pin=-1 signed=False settled=False games=0 resume=False  KB18 FINISH signature=30 club=5 role=0 slot=4 games=1 paid=480
+ink ok=True exit=0 KB18 RESUME page=Signature tests=5 club=5 pin=2 signed=False settled=False games=0 resume=False  KB18 FINISH signature=30 club=5 role=0 slot=4 games=1 paid=480
+signed ok=True exit=0 KB18 RESUME page=Welcome tests=5 club=5 pin=2 signed=True settled=False games=0 resume=False  KB18 FINISH signature=30 club=5 role=0 slot=4 games=1 paid=480
+live ok=True exit=0 KB18 RESUME page=Career tests=5 club=5 pin=2 signed=True settled=False games=0 resume=True  KB18 FINISH signature=30 club=5 role=0 slot=4 games=1 paid=480
+dual ok=True exit=0 KB18 SWAP 1 Create games=0 resume=False  KB18 SWAP 0 Off games=1 resume=False
+lineup ok=True exit=0 KB18 RESUME page=Career tests=5 club=5 pin=2 signed=True settled=False games=0 resume=False  KB18 FINISH signature=30 club=5 role=0 slot=4 games=1 paid=480
+unpaid ok=True exit=0 KB18 RESUME page=Career tests=5 club=5 pin=2 signed=True settled=False games=2 resume=True  KB18 FINISH signature=30 club=5 role=0 slot=4 games=3 paid=480
+pitch ok=True exit=0 KB18 RESUME page=Career tests=5 club=6 pin=4 signed=True settled=False games=0 resume=True  KB18 FINISH signature=30 club=6 role=1 slot=4 games=1 paid=0
+shield ok=True exit=0 KB18 SWAP 1 Create games=0 resume=False
+backup ok=True exit=0 
+protect ok=True exit=0 

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>킥앤볼 리와인드 · 경기 다시보기</title>
+<link rel="icon" href="../../Assets/Resources/Icon.png">
+<style>
+@font-face{font-family:Score;src:url('../../Assets/Resources/Pretendard-ExtraBold.ttf') format('truetype');font-weight:800;font-display:swap}
+:root{--field:#0b2034;--chalk:#f9f5e9;--green:#68efc6;--line:#314859;--blue:#bbcfdd;--bold:Score,"Malgun Gothic",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;color:var(--chalk);background:#061522;font-family:"Malgun Gothic",sans-serif;word-break:keep-all}
+main{width:min(1240px,96%);margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(370px,40%);align-items:start;gap:clamp(22px,4vw,62px);padding:clamp(20px,4vh,52px) 0}
+nav{display:flex;gap:6px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px;margin:0 0 22px}
+button,a{font:800 17px var(--bold);color:inherit;cursor:pointer;border:none;background:none}
+button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid #f9ce62;outline-offset:3px}
+nav button{flex:1;min-height:41px;background:var(--field);color:var(--blue);padding:8px 5px;transform:skew(-8deg);border-radius:2px}
+nav button span{display:block;transform:skew(8deg)}
+nav [aria-pressed=true]{color:#0b2536;background:var(--green)}
+nav button:hover:not([aria-pressed=true]){background:#193a50}
+section{display:flex;position:sticky;top:3vh;min-height:calc(92vh - 2px);align-items:center;justify-content:center;background:#030e18}
+video{display:block;width:100%;max-height:92vh;height:auto;aspect-ratio:972/990;object-fit:contain;background:#030e18;outline:1px solid #1e3848}
+section.portrait video{width:min(100%,51.75vh);aspect-ratio:9/16}
+h1,h2{font-family:var(--bold);margin:0;font-weight:800;letter-spacing:-.035em}
+.brand{display:flex;gap:12px;align-items:center;margin:0 0 22px}
+.brand img{width:43px;height:43px;object-fit:contain}
+h1{font-size:21px}.release{margin-left:auto;font:800 16px var(--bold);color:var(--green);letter-spacing:.03em}
+h2{font-size:clamp(27px,2.6vw,44px);line-height:1.18}
+#note{font-size:15px;color:var(--blue);line-height:1.6;margin:10px 0 20px;min-height:48px}
+#chapters{border-top:2px solid var(--chalk)}
+#chapters button{width:100%;display:grid;grid-template-columns:57px auto 16px;text-align:left;align-items:center;border-bottom:1px solid var(--line);min-height:clamp(42px,5.7vh,62px);padding:9px 12px;font:800 17px var(--bold);gap:8px;color:#e1ebec}
+#chapters time{font:600 15px Consolas,monospace;font-variant-numeric:tabular-nums;color:#9db4c7}
+#chapters button:hover{background:#18344b}
+#chapters [aria-current=true]{background:#103649;color:var(--green);box-shadow:inset 4px 0 0 var(--green)}
+#chapters [aria-current=true] time{color:var(--green)}
+#chapters button:after{content:"";width:8px;height:8px;border:1px solid #89a1ad;transform:rotate(45deg)}
+#chapters [aria-current=true]:after{background:#ffd16f;border-color:#ffd16f}
+footer{margin-top:21px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;color:#99b4c5;font-size:13px}
+a{font-size:14px;text-underline-offset:5px;color:var(--green);white-space:nowrap}
+#error{position:absolute;inset:0;place-content:center;background:#061522;text-align:center;padding:22px}#error:not([hidden]){display:grid}
+@media(max-width:820px){main{display:flex;flex-direction:column;width:min(600px,100%);gap:16px;padding:0 0 30px}section{top:0;z-index:3;min-height:0;width:100%;border-bottom:1px solid var(--line)}video{max-height:52svh}section.portrait video{width:min(100%,29.25svh)}article{width:100%;padding:0 16px}.brand{margin-bottom:14px}nav{margin-bottom:16px;padding-bottom:12px}nav button{font-size:15px}.brand img{width:30px;height:30px}h1{font-size:18px}#note{font-size:14px;min-height:0;margin-bottom:14px}#chapters button{font-size:16px;grid-template-columns:46px auto 11px}#chapters time{font-size:13px}}
+@media(max-height:520px) and (orientation:landscape){main{display:grid;grid-template-columns:1fr 40%;width:98%;gap:10px}section{top:0}video{max-height:100svh}section.portrait video{width:56.25svh}.brand{display:none}article{padding-top:10px}#note{font-size:13px}nav button{font-size:13px}}
+</style></head>
+<body>
+<main>
+<section id="stage" aria-label="경기 화면">
+<video id="screen" playsinline controls preload="metadata" poster="Review-Scene05/loaded.jpg" src="Review-Scene05/KB21-Comparison.mp4" aria-label="경기 전후 비교"></video>
+<div id="error" hidden>동영상을 불러오지 못했어요. 영상 파일과 이 페이지를 같은 폴더 구조로 보관해 주세요.</div>
+</section>
+<article>
+<div class="brand"><img src="../../Assets/Resources/Icon.png" alt=""><h1>킥앤볼 리와인드</h1><span class="release">KB21.2</span></div>
+<nav aria-label="영상 선택"></nav>
+<h2 id="title"></h2><p id="note"></p>
+<div id="chapters" role="group" aria-label="장면 선택"></div>
+<footer><span>Unity PC · 격리된 테스트 선수</span><a id="original">영상만 열기 ↗</a></footer>
+<noscript><a href="Review-Scene05/KB21-Comparison.mp4">전후 비교 영상</a></noscript>
+</article></main>
+<script>
+const sources=[
+ ['전후 비교','Review-Scene05/KB21-Comparison.mp4','같은 타구, 달라진 판정 화면','왼쪽은 KB20.1, 오른쪽은 KB21.2입니다. 같은 상황을 맞춰 절반 속도로 재생해요. 소리는 없습니다.',[
+ [0,'3번의 안타가 내 타석으로 이어질 때'],[3.8,'3번과 내 선수의 홈인'],[6.74,'1루 통과와 루심의 손짓'],[10.54,'6회 초 2사 만루의 세 주자'],[14.54,'골라낸 공의 위치와 구속'],[17.2,'타구를 따라가는 주심과 2루심'],[20.4,'2루 세이프와 동시에 4대2'],[24.94,'다음 타자에게 남겨 준 기회']]],
+ ['키커','Review-Scene05/KB21-Play.mp4','두 점을 앞서가는 만루 타석','전라 타이거스의 4번 키커 지우가 출전합니다. 자동 입력으로 진행한 다섯 타석을 실제 속도로 볼 수 있어요.',[
+ [0,'1회, 동료가 만든 기회'],[4.42,'첫 타석의 투런 홈런'],[11.65,'3회, 1루를 지나 달리기'],[20.97,'5회, 볼을 골라낸 뒤 뜬공'],[32.6,'6회, 2사 만루에서 2루타'],[42.19,'8번과 9번의 득점'],[45.76,'8회, 동점을 깨는 2루타'],[55.37,'경기 결산과 계약 보상']]],
+ ['투수','Review-Scene05/KB21-Pitch.mp4','두 이닝을 책임지는 선발','경상 시걸스의 서하가 선발로 나옵니다. 자동 입력으로 진행한 경기에서 출루와 실점, 공수 교대를 확인하세요.',[
+ [0,'첫 상대와 마운드 시점'],[5.95,'1루에 주자를 두고 던질 때'],[10.7,'첫 땅볼 아웃'],[20.67,'두 점을 내준 홈런'],[30.35,'뜬공 아웃부터 동료들의 반격까지'],[35.83,'2회, 4대2 리드를 지키는 투구'],[47.33,'주심의 삼진 판정'],[55.83,'세 번째 아웃과 자동 중계'],[61.7,'경기 결과와 투수 기록']]],
+ ['상황별','Lens04/KickAndBall-Editor.mp4','한눈에 보는 경기 상황','각 상황을 따로 만들어 정상 판정 경로로 재생한 검수 영상입니다. 장면이 바뀔 때 경기 기록이 초기화됩니다.',[
+ [0,'무주자부터 만루까지 여덟 배치'],[4.15,'투구 중 주자와 공의 위치'],[6.55,'파울과 밀어내기'],[8.7,'투수 시점과 주심의 콜'],[12.77,'1루에서 끝나는 세 번째 아웃'],[15.91,'상대의 2타점 2루타'],[19.65,'만루홈런과 네 번의 홈인'],[24.11,'투수 시점의 만루홈런'],[28.58,'3루 판정과 득점자']]]
+];
+const $=id=>document.getElementById(id), film=$('screen'), nav=document.querySelector('nav');
+let picked=-1, stamp=0;
+function play(t){
+ film.currentTime=t;
+ film.play().catch(()=>{if(film.error)$('error').hidden=false;});
+}
+function mark(){
+ let k=0;const list=sources[picked][4];while(k+1<list.length&&list[k+1][0]<=film.currentTime+.012)k++;
+ Array.from($('chapters').children).forEach((b,i)=>b.setAttribute('aria-current',String(i===k)));
+}
+function openTake(n,init=false){
+ if(picked===n){if(film.paused)play(film.ended?0:film.currentTime);return;}
+ picked=n;stamp++;const turn=stamp;
+ const [name,url,title,note,parts]=sources[n]; $('stage').classList.toggle('portrait',n!==0);$('error').hidden=true;
+ $('title').textContent=title;$('note').textContent=note;$('original').href=url;
+ film.setAttribute('aria-label',title);Array.from(nav.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(n===i)));
+ $('chapters').replaceChildren();
+ parts.forEach(([t,label])=>{
+   const b=document.createElement('button'), mm=document.createElement('time');
+   mm.textContent=[Math.floor(t/60),Math.floor(t%60)].map(i=>String(i).padStart(2,'0')).join(':');
+   b.append(mm,document.createTextNode(label)); b.onclick=()=>play(t);$('chapters').appendChild(b);
+ });
+ if(!init){
+   film.pause();film.removeAttribute('poster');film.src=url;film.load();
+   film.play().catch(()=>{if(turn===stamp&&film.error)$('error').hidden=false;});
+ }
+ mark();
+}
+sources.forEach(([label],i)=>{const b=document.createElement('button'), s=document.createElement('span');s.textContent=label;b.append(s);nav.appendChild(b);b.onclick=()=>openTake(i)});
+film.ontimeupdate=mark;film.onseeked=mark;film.onerror=()=>{$('error').hidden=false;};openTake(0,true);
+</script></body></html>

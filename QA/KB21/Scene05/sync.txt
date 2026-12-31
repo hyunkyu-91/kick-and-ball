@@ -1,0 +1,10 @@
+30 fps, 4544 frames, 151.467 s
+First home run frame 2702, first transition sound frame 2708, unscaled audio peak 1.1251
+First changed frame 2708, 6 identical frames (0.200 s)
+frame 2702, cue 8, delta 0.000 s
+frame 2708, cue 9, delta 0.200 s
+frame 2715, cue 10, delta 0.433 s
+frame 2723, cue 11, delta 0.700 s
+frame 2747, cue 12, delta 1.500 s
+frame 2753, cue 13, delta 1.700 s
+frame 2753, cue 14, delta 1.700 s

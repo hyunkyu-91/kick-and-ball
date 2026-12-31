@@ -1,0 +1,58 @@
+PASS Scene05 all KB21 CALL and KB18 FINISH records agree with Windows debut
+KB21 CALL HomeRun staff=False 1 outs=2->2 bags=1->0 runs=2 score=2-0 journal=4
+KB21 CALL Single staff=False 3 outs=0->0 bags=0->1 runs=0 score=2-2 journal=25
+KB21 CALL FlyOut staff=False 5 outs=0->1 bags=0->0 runs=0 score=2-2 journal=44
+KB21 CALL Double staff=False 6 outs=2->2 bags=7->6 runs=2 score=4-2 journal=57
+KB21 CALL Double staff=False 8 outs=2->2 bags=2->2 runs=1 score=5-4 journal=76
+KB18 FINISH signature=30 club=5 role=0 slot=4 games=1 paid=480
+KB18 COMMIT page=Meeting seq=21 count=5 arm=False club=5 duty=0 slot=4 signed=True settled=False
+KB18 COMMIT page=Locker seq=22 count=5 arm=False club=5 duty=0 slot=4 signed=True settled=False
+KB18 COMMIT page=Tunnel seq=23 count=5 arm=False club=5 duty=0 slot=4 signed=True settled=False
+KB18 COMMIT page=Lineup seq=24 count=5 arm=False club=5 duty=0 slot=4 signed=True settled=False
+KB18 COMMIT page=Career seq=25 count=5 arm=False club=5 duty=0 slot=4 signed=True settled=False
+KB 85.63 Auto 1 0-0 0PA Ball
+KB 95.60 Auto 1 2-0 1PA HomeRun
+KB 104.93 Auto 3 2-2 2PA Single
+KB 116.53 Auto 5 2-2 3PA FlyOut
+KB 118.13 Ready 6 2-2 3PA FlyOut
+KB 122.37 Ready 6 2-2 3PA Ball
+KB 129.67 Auto 6 4-2 4PA Double
+KB 139.13 Auto 8 5-4 5PA Double
+KB 140.73 Final 9 5-4 5PA Double
+KB 145.34 Final 9 5-4 5PA Double
+PASS Arm02 all KB21 CALL and KB18 FINISH records agree with Windows debutArm
+KB21 CALL Single staff=True 1 outs=0->0 bags=0->1 runs=0 score=0-0 journal=1
+KB21 CALL GroundOut staff=True 1 outs=0->1 bags=1->1 runs=0 score=0-0 journal=3
+KB21 CALL GroundOut staff=True 1 outs=1->2 bags=1->1 runs=0 score=0-0 journal=4
+KB21 CALL HomeRun staff=True 1 outs=2->2 bags=1->0 runs=2 score=2-0 journal=5
+KB21 CALL FlyOut staff=True 1 outs=2->3 bags=0->0 runs=0 score=2-0 journal=7
+KB21 CALL FlyOut staff=True 2 outs=0->1 bags=0->0 runs=0 score=2-4 journal=15
+KB21 CALL GroundOut staff=True 2 outs=2->3 bags=0->0 runs=0 score=2-4 journal=20
+KB18 FINISH signature=30 club=6 role=1 slot=4 games=1 paid=0
+KB18 COMMIT page=Meeting seq=21 count=5 arm=True club=6 duty=0 slot=4 signed=True settled=False
+KB18 COMMIT page=Locker seq=22 count=5 arm=True club=6 duty=1 slot=4 signed=True settled=False
+KB21 REGISTER retries=1 page=Tunnel seq=23
+KB18 COMMIT page=Tunnel seq=23 count=5 arm=True club=6 duty=1 slot=4 signed=True settled=False
+KB18 COMMIT page=Lineup seq=24 count=5 arm=True club=6 duty=1 slot=4 signed=True settled=False
+KB18 COMMIT page=Career seq=25 count=5 arm=True club=6 duty=1 slot=4 signed=True settled=False
+KB 114.23 Auto 1 2-0 0PA FlyOut
+KB 139.63 Auto 2 2-4 0PA GroundOut
+KB 141.23 Final 9 6-9 0PA GroundOut
+KB 145.84 Final 9 6-9 0PA GroundOut
+KB21 SHOT 0 at 0.07 bases=0 arm=False
+KB21 SHOT 1 at 0.57 bases=1 arm=False
+KB21 SHOT 2 at 1.07 bases=2 arm=False
+KB21 SHOT 3 at 1.57 bases=3 arm=False
+KB21 SHOT 4 at 2.07 bases=4 arm=False
+KB21 SHOT 5 at 2.57 bases=5 arm=False
+KB21 SHOT 6 at 3.07 bases=6 arm=False
+KB21 SHOT 7 at 3.57 bases=7 arm=False
+KB21 SHOT 10 at 7.50 bases=7 arm=False
+KB21 SHOT 11 at 8.67 bases=7 arm=True
+KB21 SHOT 14 at 11.60 bases=7 arm=True
+KB21 SHOT 15 at 12.77 bases=1 arm=False
+KB21 SHOT 16 at 15.90 bases=7 arm=True
+KB21 SHOT 17 at 19.63 bases=7 arm=False
+KB21 SHOT 18 at 24.10 bases=7 arm=True
+KB21 SHOT 19 at 28.57 bases=7 arm=False
+PASS initially occupied base masks 0..7 in synthetic lens reel

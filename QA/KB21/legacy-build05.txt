@@ -1,0 +1,1 @@
+KB21 LEGACY PASS games=4096 turns=368099 walkoffs=107 roles=4 seats=9

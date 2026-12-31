@@ -1,0 +1,4 @@
+Windows .NET storage-only probe. Synthetic integer codec.
+ReadError=32 priorKept=True refused=True hardConflict=True stage=prior
+AfterRelease=False seq=21 staleDenied=False
+PostMoveCalls=1 confirmed=0 destination=valid

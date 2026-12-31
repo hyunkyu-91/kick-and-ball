@@ -1,0 +1,10 @@
+fresh page direct seek, loaded bases in view
+screen 1366x820 width=1366 buttons=ok
+screen 390x844 width=390 buttons=ok
+screen 820x390 width=820 buttons=ok
+screen 1024x660 width=1024 buttons=ok
+Review-Scene05/KB21-Comparison.mp4 972x990 26.60s chapters=8 play/seek=ok
+Review-Scene05/KB21-Play.mp4 486x864 65.91s chapters=8 play/seek=ok
+Review-Scene05/KB21-Pitch.mp4 486x864 71.73s chapters=9 play/seek=ok
+Lens04/KickAndBall-Editor.mp4 486x864 32.53s chapters=9 play/seek=ok
+PASS local playback, no page errors or network request

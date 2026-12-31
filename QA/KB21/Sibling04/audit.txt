@@ -1,0 +1,13 @@
+ok=True Rookie18 copied byte-for-byte
+ok=True Rookie18B copied byte-for-byte
+ok=True A both generations contain known truncated test input
+ok=True A live journal has two entries with one tag and nonempty tape
+ok=True B independent creation seq=1 seed=18032 club=-1
+ok=True Fresh process reached end of debut
+ok=True A all files unchanged, including damaged registration and live match journal
+ok=True B two consecutive versions after opening 24 25
+ok=True B same seed, five results, signed contract and signature
+ok=True B first game persisted, XP=152
+ok=True Relaunch selected B and loaded its saved first game in the normal game reader
+ok=True Reopening the contract did not write to either player
+ok=True No third profile JSON in isolated test directory

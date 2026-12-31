@@ -1,0 +1,12 @@
+# Preserve the Unity checkpoint byte-for-byte across platforms.
+* -text
+/README.md text eol=lf
+docs/**/*.md text eol=lf
+*.cs diff=csharp
+*.png binary
+*.jpg binary
+*.fbx binary
+*.wav binary
+*.mp4 binary
+*.ttf binary
+*.pdf binary

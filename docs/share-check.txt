@@ -1,0 +1,8 @@
+cross 0 8.1s  KB03 PASS cross clock=0.3333333 frames=10
+board 0 3.4s  KB03 PASS board clock=7.166661 frames=215
+debutStore21 0 6.1s  KB03 PASS debutStore21 clock=88.76566 frames=2663
+debut 0 5.7s  KB03 PASS debut clock=90.39896 frames=2712
+debutArm 0 5.8s  KB03 PASS debutArm clock=90.3323 frames=2710
+call21 0 3.1s  KB03 PASS call21 clock=0.4 frames=12
+crossKick21 0 3.1s  KB03 PASS crossKick21 clock=0.4 frames=12
+callArmOut21 0 5s  KB03 PASS callArmOut21 clock=0.4 frames=12
